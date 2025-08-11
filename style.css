@@ -1,0 +1,76 @@
+.container{
+    height: 600px;
+    width: 900px;
+    border: 2px solid black;
+    display: flex;
+    box-shadow: 2px 2px mintcream;
+    margin :auto;
+}
+img{
+    height:600px ;
+    width: 700px;
+    opacity: 0.8;
+}
+.regform{
+    height: 600px;
+    width:900px;
+    border:2px solid red;
+    padding-left: 20px;
+    background:floralwhite;
+}
+h2{
+ font-family: 'segoe UI';
+ font-size: 40px;
+ font-style: normal;
+ text-shadow:2px 2px  ;
+ color:aqua;
+}
+#s,#u{
+    color:blue;
+}
+#g,#p{
+    color:royalblue;
+}
+#i,#n{
+    color: blueviolet;
+}
+.ff{
+    margin-top: 35px;;
+}
+.label{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    
+}
+.btn{
+    margin-top:25px;
+}
+.a{
+    text-decoration: none;
+    color:black;
+    font-weight: bolder;
+}
+#btn1{
+    height:30px;
+    width:100px;
+    background: blue;
+    border:2px solid white;
+    border-radius: 50px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+#btn2{
+    
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    padding-top: 5px;
+    background: white;
+    border: 1px solid white;
+}
+ipt{
+    height :20px;
+    width :250px;
+    margin-top: 5px;
+    border:2px solid gray;
+    border-color:transparent ;
+}
+
+
+
